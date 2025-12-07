@@ -1,0 +1,2 @@
+# telegram-bo
+Majburiy obunam
